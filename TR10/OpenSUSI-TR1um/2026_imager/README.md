@@ -26,4 +26,5 @@ LVSルールのうち05_Compare.lvsファイルをコピーし、76行目(`schem
 ![](tb_imager_tran_2.png)
 ![](tb_imager_tran_3.png)
 
-※あとで各ブロックの動作も含めてデザインレポートにまとめる
+## 設計結果まとめ
+[DesignReport_ImageSensor_OpenSUSI-TR1um.pptx](DesignReport_ImageSensor_OpenSUSI-TR1um.pptx)
